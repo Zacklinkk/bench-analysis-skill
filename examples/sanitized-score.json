@@ -1,0 +1,31 @@
+[
+  {
+    "test_id": "synthetic-calendar-001",
+    "pass": false,
+    "error_type": "instance_state_mismatch",
+    "error_message": "Expected one confirmed event; observed one draft event.",
+    "details": {
+      "event.status": {
+        "expected": "confirmed",
+        "actual": "draft"
+      }
+    }
+  },
+  {
+    "test_id": "synthetic-mail-002",
+    "pass": false,
+    "error_type": "grader_equivalence_gap",
+    "error_message": "Semantically equivalent recipient ordering was rejected.",
+    "details": {
+      "recipients": {
+        "expected": ["user-a@example.invalid", "user-b@example.invalid"],
+        "actual": ["user-b@example.invalid", "user-a@example.invalid"]
+      }
+    }
+  },
+  {
+    "test_id": "synthetic-files-003",
+    "pass": true,
+    "score": 1.0
+  }
+]
